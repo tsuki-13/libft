@@ -1,0 +1,30 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_memcpy.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/10/17 14:24:57 by mabar             #+#    #+#             */
+/*   Updated: 2025/10/17 16:01:04 by mabar            ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include <stddef.h>
+
+void	*ft_memcpy(void *dest, const void *src, size_t n)
+{
+	unsigned char		*a;
+	const unsigned char	*b;
+	size_t				r;
+
+	a = (unsigned char *)dest;
+	b = (const unsigned char *)src;
+	r = 0;
+	while (r < n)
+	{
+		a[r] = b[r];
+		r++;
+	}
+	return (dest);
+}
