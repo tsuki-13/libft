@@ -6,13 +6,11 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:07:53 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/24 08:50:05 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
-#include <stdlib.h>
 
 static int	ft_charset(char s, const char *set)
 {
@@ -30,27 +28,24 @@ static int	ft_charset(char s, const char *set)
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	int		i;
-	int		j;
-	char	*news;
-	int		k;
+	int		start;
+	int		end;
+	char	*trimmed;
+	int		len;
 
-	i = 0;
-	j = ft_strlen(s1) - 1;
-	k = 0;
-	while (ft_charset(s1[i], set))
-		i++;
-	while (ft_charset(s1[j], set))
-		j--;
-	news = (char *)malloc(sizeof(char) * (j - i + 2));
-	if (news == NULL)
+	if (!s1 || !set)
 		return (NULL);
-	while (i <= j)
-	{
-		news[k] = s1[i];
-		k++;
-		i++;
-	}
-	news[k] = '\0';
-	return (news);
+	start = 0;
+	while (s1[start] && ft_charset(s1[start], set))
+		start++;
+	end = ft_strlen(s1);
+	while (end > start && ft_charset(s1[end - 1], set))
+		end--;
+	len = end - start;
+	trimmed = (char *)malloc(sizeof(char) * (len + 1));
+	if (!trimmed)
+		return (NULL);
+	ft_memcpy(trimmed, s1 + start, len);
+	trimmed[len] = '\0';
+	return (trimmed);
 }
