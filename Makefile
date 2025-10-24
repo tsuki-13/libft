@@ -19,6 +19,6 @@ clean:
 fclean: clean
 	rm -f $(NAME) 
 re: fclean all
-bonus: $(BNSSRC) $(BNSOBJ)
-	ar rcs $(NAME) $(BNSSRC) $(BNSOBJ)
+bonus: $(BNSOBJ)
+	ar rcs $(NAME) $(BNSOBJ)
 .PHONY:clean fclean re bonus
