@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 11:20:25 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:14:15 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/24 08:44:06 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 # define LIBFT_H
 # include <stddef.h>
 # include <stdlib.h>
-#	include <unistd.h>
+# include <unistd.h>
 
 int					ft_isalpha(int c);
 int					ft_isdigit(int c);
