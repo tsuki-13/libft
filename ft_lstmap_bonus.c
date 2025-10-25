@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap_bonus.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mabar <marvin@42.fr>                       +#+  +:+       +#+        */
+/*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/23 18:03:22 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:03:22 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/25 17:53:49 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,13 +16,21 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*head;
 	t_list	*new;
+	void	*temp;
 
+	if (!lst || !f || !del)
+		return (NULL);
 	head = NULL;
 	while (lst)
 	{
-		new = ft_lstnew(f(lst->content));
+		temp = f(lst->content);
+		new = ft_lstnew(temp);
 		if (new == NULL)
+		{
 			ft_lstclear(&head, del);
+			del(temp);
+			return (NULL);
+		}
 		ft_lstadd_back(&head, new);
 		lst = lst->next;
 	}

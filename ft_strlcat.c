@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mabar <marvin@42.fr>                       +#+  +:+       +#+        */
+/*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/17 14:24:58 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/25 17:30:43 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	i = 0;
 	j = 0;
 	k = 0;
+	if (!dst && size == 0)
+		return (0);
 	while (dst[i] && i < size)
 		i++;
 	while (src[j])

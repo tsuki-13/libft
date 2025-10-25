@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 09:43:15 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:12:09 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/25 09:25:06 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	size_t	totalsize;
 	char	*s;
 
+	if (!s1 || !s2)
+		return (NULL);
 	totalsize = ft_strlen(s1) + ft_strlen(s2);
 	s = (char *)malloc(totalsize + 1);
 	if (s == NULL)

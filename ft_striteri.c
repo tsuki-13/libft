@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/20 16:16:11 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/25 09:47:31 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 	size_t	i;
 	size_t	j;
 
+	if (!s || !f)
+		return ;
 	j = 0;
 	i = ft_strlen(s);
 	while (j < i)
