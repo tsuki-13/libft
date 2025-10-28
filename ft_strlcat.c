@@ -6,10 +6,11 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 17:30:43 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/27 14:36:27 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stdio.h>
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
@@ -22,7 +23,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	j = 0;
 	k = 0;
 	if (!dst && size == 0)
-		return (0);
+		return (ft_strlen(src));
 	while (dst[i] && i < size)
 		i++;
 	while (src[j])

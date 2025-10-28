@@ -6,25 +6,30 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:57 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:09:52 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/27 15:55:31 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 #include <unistd.h>
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	char	*s;
-	int		i;
+	char	a;
 
-	s = ft_itoa(n);
-	i = 0;
-	while (s[i])
+	if (n == -2147483648)
 	{
-		write(fd, &s[i], 1);
-		i++;
+		write(fd, "-2147483648", 11);
+		return ;
 	}
-	free(s);
+	if (n < 0)
+	{
+		write(fd, "-", 1);
+		n = n * -1;
+	}
+	if (n > 9)
+		ft_putnbr_fd(n / 10, fd);
+	a = (n % 10) + '0';
+	write(fd, &a, 1);
+	return ;
 }

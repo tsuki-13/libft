@@ -21,11 +21,8 @@ all: $(NAME)
 $(NAME): $(OBJ)
 	ar rcs $(NAME) $(OBJ)
 
-bonus : .bonus_done
-
-.bonus_done: $(BONUS_OBJ)
-	ar rcs $(NAME) $(BONUS_OBJ)
-	@touch .bonus_done
+bonus: $(BONUS_OBJ) $(OBJ)
+	ar rcs $(NAME)  $(OBJ) $(BONUS_OBJ)
 
 %.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
@@ -34,7 +31,7 @@ clean:
 	rm -f $(OBJ) $(BONUS_OBJ)
 
 fclean: clean
-	rm -f $(NAME) .bonus_done
+	rm -f $(NAME)
 
 re: fclean all
 

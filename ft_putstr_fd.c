@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putstr_fd.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mabar <marvin@42.fr>                       +#+  +:+       +#+        */
+/*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:57 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/17 14:24:58 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/27 16:42:47 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,11 @@
 
 void	ft_putstr_fd(char *s, int fd)
 {
-	size_t	i;
-	size_t	j;
-
-	i = 0;
-	j = 0;
-	while (s[i])
-		i++;
-	while (j < i)
+	if (!s)
+		return ;
+	while (*s)
 	{
-		write(fd, &s[j], 1);
-		j++;
+		write(fd, s, 1);
+		s++;
 	}
 }
