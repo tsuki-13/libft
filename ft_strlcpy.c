@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 17:29:23 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:34:55 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
 	size_t	i;
 	size_t	a;
-
 	i = 0;
 	a = 0;
 	while (src[a])

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstadd_front_bonus.c                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mabar <marvin@42.fr>                       +#+  +:+       +#+        */
+/*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/23 18:03:22 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:03:22 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:33:44 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 {
 	if (!lst || !new)
 		return ;
+
 	new->next = *lst;
 	*lst = new;
 }

@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:56 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/29 15:24:06 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:31:40 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ void	*ft_calloc(size_t nmemb, size_t size)
 {
 	unsigned char	*a;
 	size_t			i;
-
 	i = 0;
 	if (nmemb != 0 && (nmemb * size) / nmemb != size)
 		return (NULL);

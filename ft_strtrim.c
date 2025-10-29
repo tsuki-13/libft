@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 16:53:40 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:35:09 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,6 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		end;
 	char	*trimmed;
 	int		len;
-
 	if (!s1 || !set)
 		return (NULL);
 	start = 0;

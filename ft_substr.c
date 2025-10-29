@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:59 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 16:48:56 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:35:11 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	size_t	sub_len;
 	size_t	s_len;
 	char	*sub;
-
 	if (!s)
 		return (NULL);
 	s_len = ft_strlen((char *)s);

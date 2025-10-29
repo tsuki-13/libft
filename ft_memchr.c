@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:57 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/28 20:15:06 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:34:12 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ void	*ft_memchr(const void *s, int c, size_t n)
 {
 	unsigned char	*a;
 	size_t			r;
-
 	r = 0;
 	a = (unsigned char *)s;
 	while (r < n)

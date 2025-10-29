@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstnew_bonus.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mabar <marvin@42.fr>                       +#+  +:+       +#+        */
+/*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/23 18:03:22 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:03:22 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:34:07 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@ t_list	*ft_lstnew(void *content)
 	newlist = malloc(sizeof(t_list));
 	if (newlist == NULL)
 		return (NULL);
+
 	newlist->content = content;
 	newlist->next = NULL;
 	return (newlist);

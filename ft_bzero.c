@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:56 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 17:23:34 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:31:37 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ void	ft_bzero(void *s, size_t n)
 {
 	unsigned char	*a;
 	size_t			r;
-
 	a = (unsigned char *)s;
 	r = 0;
 	while (r < n)

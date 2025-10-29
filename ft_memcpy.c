@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:57 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 17:23:45 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:34:15 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,6 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	unsigned char		*a;
 	const unsigned char	*b;
 	size_t				r;
-
 	a = (unsigned char *)dest;
 	b = (const unsigned char *)src;
 	r = 0;

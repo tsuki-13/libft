@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 16:09:14 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 17:46:16 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:33:37 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,6 @@ static char	ft_putnbr(int n)
 static int	calc_size(int n)
 {
 	int	count;
-
 	count = 0;
 	if (n < 0)
 	{
@@ -38,7 +37,6 @@ static int	calc_size(int n)
 static void	ft_fitins(char *s, int count, int n)
 {
 	int	i;
-
 	i = 0;
 	if (n < 0)
 	{
@@ -60,7 +58,6 @@ char	*ft_itoa(int n)
 {
 	int		count;
 	char	*s;
-
 	if (n == 0)
 	{
 		s = (char *)malloc(2);

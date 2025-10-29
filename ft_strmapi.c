@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/25 09:28:08 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:35:01 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	char	*a;
 	size_t	i;
 	size_t	j;
-
 	if (!s || !f)
 		return (NULL);
 	i = ft_strlen(s);

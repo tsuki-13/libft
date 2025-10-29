@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:56 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/27 16:06:22 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:31:31 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,6 @@ int	ft_atoi(const char *nptr)
 	size_t	i;
 	int		result;
 	int		sign;
-
 	i = 0;
 	result = 0;
 	sign = 1;

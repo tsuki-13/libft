@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/23 18:03:22 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/28 11:26:26 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:34:03 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,9 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*head;
 	t_list	*new;
 	void	*temp;
-
 	if (!lst || !f || !del)
 		return (NULL);
+		
 	head = NULL;
 	while (lst)
 	{
