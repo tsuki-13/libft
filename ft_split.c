@@ -6,7 +6,7 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:58 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/23 18:09:23 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 12:45:04 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -95,4 +95,25 @@ char	**ft_split(const char *s, char c)
 	}
 	a[i] = NULL;
 	return (a);
+}
+
+#include<stdio.h>
+int main ()
+{
+
+	char *s= "..............";
+	char p = '.';
+	char **r = ft_split(s,p);
+	while (r)
+	{
+		printf("%s",*r);
+		free(*r);
+		r++;	
+	}
+	free(r);
+	
+	return 0;
+
+
+
 }

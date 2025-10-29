@@ -6,12 +6,12 @@
 /*   By: mabar <mabar@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 14:24:57 by mabar             #+#    #+#             */
-/*   Updated: 2025/10/27 16:41:50 by mabar            ###   ########.fr       */
+/*   Updated: 2025/10/29 15:23:40 by mabar            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
-
+  #include <fcntl.h>
 void	ft_putendl_fd(char *s, int fd)
 {
 	if (!s)
@@ -23,3 +23,4 @@ void	ft_putendl_fd(char *s, int fd)
 	}
 	write(fd, "\n", 1);
 }
+
